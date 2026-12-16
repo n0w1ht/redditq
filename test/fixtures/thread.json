@@ -1,0 +1,21 @@
+{
+  "post": {"id": "t3_1ylgb5w", "subreddit": "emacs",
+     "title": "Benchmarking Romacs",
+     "author": "romacs_dev", "score": 72, "comments": 8,
+     "created": "2026-12-15T14:31:00.000Z",
+     "url": "https://www.reddit.com/r/emacs/comments/1ylgb5w/benchmarking_romacs/",
+     "permalink": "/r/emacs/comments/1ylgb5w/benchmarking_romacs/",
+     "flair": "Release",
+     "body": "This is the secret body with a [link](https://example.com).\n\n**Results** below.",
+     "stickied": false, "nsfw": false},
+  "comments": [
+    {"id": "t1_a", "author": "alice", "score": 40, "created": "2026-12-15T15:00:00.000Z",
+     "body": "Nice work.\n* not a heading",
+     "replies": [
+       {"id": "t1_b", "author": "bob", "score": 12, "created": "2026-12-15T15:10:00.000Z",
+        "body": "Agreed, `native-comp` helps.", "replies": []}
+     ]},
+    {"id": "t1_c", "author": "carol", "score": 3, "created": "2026-12-15T16:00:00.000Z",
+     "body": "What about GC?", "replies": []}
+  ]
+}

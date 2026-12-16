@@ -1,0 +1,20 @@
+{
+  "subreddit": "emacs",
+  "sort": "hot",
+  "posts": [
+    {"id": "t3_1yl5tc4", "subreddit": "emacs",
+     "title": "Fortnightly Tips, Tricks, and Questions — 2026-12-15 / week 50",
+     "author": "AutoModerator", "score": 10, "comments": 0,
+     "created": "2026-12-15T00:00:07.000Z",
+     "url": "https://www.reddit.com/r/emacs/comments/1yl5tc4/fortnightly_tips/",
+     "permalink": "/r/emacs/comments/1yl5tc4/fortnightly_tips/",
+     "flair": null, "body": "Ask anything.", "stickied": true, "nsfw": false},
+    {"id": "t3_1ylgb5w", "subreddit": "emacs",
+     "title": "Benchmarking Romacs",
+     "author": "romacs_dev", "score": 72, "comments": 8,
+     "created": "2026-12-15T14:31:00.000Z",
+     "url": "https://www.reddit.com/r/emacs/comments/1ylgb5w/benchmarking_romacs/",
+     "permalink": "/r/emacs/comments/1ylgb5w/benchmarking_romacs/",
+     "flair": "Release", "body": "This is the secret body.", "stickied": false, "nsfw": false}
+  ]
+}
